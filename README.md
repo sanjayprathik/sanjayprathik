@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Sanjay Prathik 👋
 
-<!--
-**sanjayprathik/sanjayprathik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Java Full Stack Developer | Fresher
 
-Here are some ideas to get you started:
+I'm a passionate Java Full Stack Developer interested in building web applications and backend systems. I enjoy learning new technologies and solving programming problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technical Skills
+
+- **Programming:** Java
+- **Backend:** JDBC, Hibernate, Servlets, JSP, Spring, Spring Boot
+- **Frontend:** HTML, CSS, JavaScript
+- **Database:** MySQL
+- **Tools:** Eclipse, Git, GitHub, Maven
+
+## 🚀 Featured Projects
+
+### 1. CareerPilotAI
+Java Full Stack career platform with resume analysis, job search, and job recommendations.
+
+### 2. Student Management System
+Hibernate-based application for managing student records with CRUD operations.
+
+### 3. Bank Management System
+Java JDBC-based banking application with account management and banking operations.
+
+## 🎯 Currently Learning
+- Problem solving
+- Data Structures and Algorithms
+- Advanced Java
+
+## 📫 Connect With Me
+- GitHub: [@sanjayprathik](https://github.com/sanjayprathik)
