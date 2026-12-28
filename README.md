@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./assets/github-banner.png" width="100%" />
+</p>
 # Hi, I'm Sanjay Prathik 👋
 
 ### Java Full Stack Developer | Fresher
