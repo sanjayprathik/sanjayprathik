@@ -6,76 +6,150 @@
 
 ### JAVA BACKEND DEVELOPER
 
-*Building • Learning • Innovating*
+*Build • Code • Innovate*
 
-[![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com/)
-[![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
-[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-21191B?style=for-the-badge&logo=github&logoColor=C9A46A)](https://github.com/sanjayprathik)
+[![Java](https://img.shields.io/badge/Java-570D25?style=for-the-badge&logo=openjdk&logoColor=C9A46A)](https://www.java.com/)
+[![Spring Boot](https://img.shields.io/badge/Spring_Boot-570D25?style=for-the-badge&logo=springboot&logoColor=C9A46A)](https://spring.io/projects/spring-boot)
 
 </div>
 
 ---
 
-## ABOUT ME
+## ◈ ABOUT ME
 
-I'm a Java Backend Developer interested in building practical applications and developing reliable backend systems.
+Hello! I'm **Sanjay Prathik**, a Java Backend Developer passionate about building practical applications and solving real-world problems through technology.
 
-- Java and Spring Boot developer.
-- Experience with JDBC, Hibernate and MySQL.
-- Interested in backend architecture and problem-solving.
-- Always exploring new technologies and improving my skills.
+- Focused on Java backend development.
+- Building applications using Spring Boot and Hibernate.
+- Working with relational databases and backend technologies.
+- Interested in clean code, problem-solving and software architecture.
 
-## TECHNICAL SKILLS
+---
 
-| Category | Technologies |
-|---|---|
-| Programming | Java, SQL |
-| Backend | Spring Boot, Hibernate, JDBC, Servlets |
-| Database | MySQL |
-| Frontend | HTML, CSS, JavaScript |
-| Tools | Git, GitHub, Maven, Eclipse |
+## ◈ TECHNICAL ARSENAL
 
-## FEATURED PROJECTS
+<div align="center">
 
-**01 — Bank Management System**
+### Programming Language
 
-Java · JDBC · MySQL
+<img src="https://skillicons.dev/icons?i=java" height="48"/>
 
-**02 — Student Management System**
+### Backend Development
 
-Java · Hibernate · MySQL
+<img src="https://skillicons.dev/icons?i=spring,hibernate" height="48"/>
 
-**03 — CareerPilot AI**
+### Database & Frontend
 
-AI-based application
+<img src="https://skillicons.dev/icons?i=mysql,html,css,js" height="48"/>
 
-**04 — QYVERO**
+### Development Tools
 
-Web application
+<img src="https://skillicons.dev/icons?i=git,github,maven,eclipse" height="48"/>
 
-## CURRENT FOCUS
+</div>
 
-- Advanced Java and Spring Boot
+---
+
+## ◈ FEATURED PROJECTS
+
+<table>
+<tr>
+<td width="50%">
+
+### 🏦 Bank Management System
+
+**Java | JDBC | MySQL**
+
+- Banking operations
+- Database connectivity
+- Account management
+
+[View Repository](https://github.com/sanjayprathik/Bank-Management-System--JDBC-)
+
+</td>
+<td width="50%">
+
+### 🎓 Student Management System
+
+**Java | Hibernate | MySQL**
+
+- Student CRUD operations
+- Hibernate ORM
+- Entity relationships
+
+[View Repository](https://github.com/sanjayprathik/Student-Management-System-Hibernate)
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🤖 CareerPilot AI
+
+**AI-Based Application**
+
+- Career-focused application
+- AI-powered features
+
+[View My Repositories](https://github.com/sanjayprathik?tab=repositories)
+
+</td>
+<td width="50%">
+
+### ✦ QYVERO
+
+**Web Application**
+
+- Modern web application
+- Backend and frontend development
+
+[View My Repositories](https://github.com/sanjayprathik?tab=repositories)
+
+</td>
+</tr>
+</table>
+
+---
+
+## ◈ GITHUB ANALYTICS
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sanjayprathik&show_icons=true&hide_border=true&bg_color=21191B&title_color=C9A46A&icon_color=C9A46A&text_color=F7F0E7"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanjayprathik&layout=compact&hide_border=true&bg_color=21191B&title_color=C9A46A&text_color=F7F0E7"/>
+
+</div>
+
+---
+
+## ◈ CURRENT FOCUS
+
+- Advanced Java & Spring Boot
 - Data Structures and Algorithms
-- Backend development
-- Writing clean and maintainable code
-
-## GITHUB STATISTICS
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=sanjayprathik&show_icons=true&theme=dark&bg_color=21191B&title_color=C9A46A&icon_color=C9A46A&text_color=F7F0E7&hide_border=true" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanjayprathik&layout=compact&theme=dark&bg_color=21191B&title_color=C9A46A&text_color=F7F0E7&hide_border=true" />
-
-</div>
+- Backend architecture
+- Building practical software projects
 
 ---
 
+## ◈ LET'S CONNECT
+
 <div align="center">
 
-### BUILD • CODE • INNOVATE
+<a href="https://github.com/sanjayprathik">
+<img src="https://img.shields.io/badge/GitHub-21191B?style=for-the-badge&logo=github&logoColor=C9A46A"/>
+</a>
 
-*Dream Big, Build Better.*
+
+<a href="mailto:sanjayprathik2006@gmail.comL">
+<img src="https://img.shields.io/badge/Email-21191B?style=for-the-badge&logo=gmail&logoColor=C9A46A"/>
+</a>
+
+<br/><br/>
+
+**DREAM BIG. BUILD BETTER.**
+
+*Turning ideas into practical solutions.*
 
 </div>
